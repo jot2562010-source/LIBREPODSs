@@ -23,7 +23,7 @@ jobs:
           java-version: '21'
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
       - name: Install SDK
         run: sdkmanager 'ndk;30.0.14904198' 'cmake;3.22.1' 'platforms;android-37' 'build-tools;37.0.0'
